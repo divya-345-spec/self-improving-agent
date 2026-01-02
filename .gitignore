@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+
+# Build folders
+dist/
+build/
+
+# Runtime files
+output.json
+task_input.txt
+model.txt
+memory.json
+feedback.json
+
+# OS / Python
+__pycache__/
+*.pyc
+
